@@ -325,6 +325,6 @@ Power BI
 
 ## 👨‍💻 Author
 
-**Shrikant Dutonde**
+**Janhavi Kayasth**
 
 This project was developed as a practical data engineering and cloud analytics project, demonstrating an end-to-end retail data warehouse solution using AWS, Snowflake, PySpark, SQL, and Power BI.
